@@ -1,0 +1,42 @@
+{
+  "eda": {
+    "fraud_rate_pct": 0.1667,
+    "n_fraud": 473,
+    "n_legit": 283253,
+    "median_amount_legit": 22.0,
+    "median_amount_fraud": 9.82,
+    "mean_amount_legit": 88.41,
+    "mean_amount_fraud": 123.87,
+    "peak_fraud_rate_hour": 2,
+    "peak_fraud_rate_pct": 1.451,
+    "lowest_volume_hour": 4,
+    "overall_fraud_rate_pct": 0.1667
+  },
+  "model_comparison": {
+    "logistic_regression": {
+      "roc_auc": 0.9662,
+      "pr_auc": 0.6856
+    },
+    "random_forest": {
+      "roc_auc": 0.9791,
+      "pr_auc": 0.8087
+    },
+    "xgboost": {
+      "roc_auc": 0.9664,
+      "pr_auc": 0.7991
+    },
+    "isolation_forest_unsupervised": {
+      "roc_auc": 0.9409,
+      "pr_auc": 0.1175
+    }
+  },
+  "best_supervised_model": "random_forest",
+  "best_threshold": 0.08,
+  "best_threshold_net_value": 11977.24,
+  "default_threshold_0.5_net_value": 6927.46,
+  "n_test": 85118,
+  "assumptions": {
+    "review_cost_per_flag": 5.0,
+    "avg_fraud_amount_used_for_loss": 123.87
+  }
+}
